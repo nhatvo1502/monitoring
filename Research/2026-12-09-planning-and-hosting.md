@@ -1,6 +1,6 @@
 # Planning & hosting research — 2026-12-09
 
-Status: **paused, waiting on a hosting decision.** Resume from "Open decisions" below.
+Status: **Decided 2026-12-09: design A (lean self-host) in the company AWS account.** Next: Research/data-source-catalog.md.
 
 ## Goal
 Monitoring system for a small e-commerce company (also an IT Manager portfolio project).
@@ -85,7 +85,7 @@ Idea: dump all logs into one Microsoft-native place, in the company's own Azure 
 Sources: https://learn.microsoft.com/azure/sentinel/billing, https://azure.microsoft.com/pricing/offers/sentinel-microsoft-365-offer, https://underdefense.com/industry-pricings/microsoft-sentinel-pricing/, https://learn.microsoft.com/azure/sentinel/data-connectors/google-workspace-g-suite, https://learn.microsoft.com/azure/sentinel/data-connectors-reference
 
 ## Open decisions
-- [ ] Hosting design: A (recommended), B, C, D (Sentinel) or A+D hybrid.
+- [x] Hosting design: **A** (chosen 2026-12-09).
 - [ ] Which M365 license tier? (E5 makes Entra sign-ins free in Sentinel.)
 - [ ] Confirm Dec 18 covers both milestones.
 
